@@ -1,0 +1,8 @@
+{
+  "packageName": "br.com.faetv.pro",
+  "versionCode": 4,
+  "versionName": "2.0.1",
+  "apkUrl": "https://github.com/fabiofurtado101-cyber/FAE-TV-PRO-UPDATE/releases/download/v2.0.1/FAE_TV_PRO_2.0.1.apk",
+  "sha256": "733f3dccd53d3385cd6c4b9ef9f0f55a0008afcebc6e28069f0b0a68c53b384d",
+  "notes": "Previa de canais antes da tela cheia, qualidade na barra do player, tela inicial renovada e novo icone FAE TV."
+}
