@@ -1,8 +1,8 @@
 {
   "packageName": "br.com.faetv.pro",
-  "versionCode": 9,
-  "versionName": "2.0.6",
-  "apkUrl": "https://github.com/fabiofurtado101-cyber/FAE-TV-PRO-UPDATE/releases/download/v2.0.6/FAE_TV_PRO_2.0.6.apk",
-  "sha256": "cb5f1e21fd6eaf167e0ce5fbeff13a745da1da8ab97ffa9448684b76c1f5044a",
-  "notes": "Menu automatico, data e hora, miniaturas compactas, recomendacoes e navegacao de canais aprimorada."
+  "versionCode": 10,
+  "versionName": "2.0.7",
+  "apkUrl": "https://github.com/fabiofurtado101-cyber/FAE-TV-PRO-UPDATE/releases/download/v2.0.7/FAE_TV_PRO_2.0.7.apk",
+  "sha256": "09d984d6ee20ae3485620b78a1e10ad2bcfa7aaa63e8fcb164830b2bb5bfadb3",
+  "notes": "Controle parental seletivo, detalhes refinados, sugestoes personalizadas e melhorias na previa de canais."
 }
