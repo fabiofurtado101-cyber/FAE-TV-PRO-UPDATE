@@ -1,8 +1,8 @@
 {
   "packageName": "br.com.faetv.pro",
-  "versionCode": 12,
-  "versionName": "2.1.1",
-  "apkUrl": "https://github.com/fabiofurtado101-cyber/FAE-TV-PRO-UPDATE/releases/download/v2.1.1/FAE_TV_PRO_2.1.1.apk",
-  "sha256": "a5ef38b3a27ba9d952ab46c360f09023d1faca7014f9c5cfa39e877687cbe94c",
-  "notes": "Licenciamento integrado, codigo de suporte reduzido e melhorias de interface."
+  "versionCode": 14,
+  "versionName": "2.1.3",
+  "apkUrl": "https://github.com/fabiofurtado101-cyber/FAE-TV-PRO-UPDATE/releases/download/v2.1.3/FAE_TV_PRO_2.1.3.apk",
+  "sha256": "0cd1bbd7b9414e49a77cd73044dd3932e64f37e9f9674c2ed018a5ed37d9ea9f",
+  "notes": "Login direto sem painel e correcao da selecao de categorias apos sair da tela cheia."
 }
